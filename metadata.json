@@ -1,0 +1,6 @@
+{
+  "name": "Sunflower Garden · English Plantation Game",
+  "description": "An interactive storybook English vocabulary game for students to learn plantation words: sunflower seed, soil, sunflower, sprout, come out, grow into, and bloom.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
